@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A message for Tehniyat ❤️</title>
+<style>
+:root{color-scheme:dark}*{box-sizing:border-box}body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 50% 20%,#14251b 0,#050807 55%,#020303 100%);color:#eaffef;font-family:Georgia,serif;display:grid;place-items:center;overflow-x:hidden}.scan{position:fixed;inset:0;pointer-events:none;background:repeating-linear-gradient(0deg,transparent 0 3px,#7aff9a08 4px 5px);z-index:5}.wrap{width:min(960px,94vw);padding:26px 0;text-align:center}.terminal{font:13px/1.8 ui-monospace,monospace;color:#69ff9a;text-align:left;border:1px solid #286a42;background:#020805d9;border-radius:12px;padding:14px 18px;margin:0 auto 22px;box-shadow:0 0 35px #00ff6630}.tag{color:#8aa995;font:11px ui-monospace,monospace;letter-spacing:.18em;text-transform:uppercase}.heading{font-size:clamp(34px,7vw,68px);margin:12px 0 20px;text-shadow:0 0 24px #ff5b9c55}.heading span{color:#ff8db8}.video-frame{position:relative;max-width:560px;margin:0 auto;border:1px solid #ff8db866;border-radius:18px;overflow:hidden;box-shadow:0 0 50px #ff4d9230;background:#000}.video-frame video{display:block;width:100%;max-height:68vh;object-fit:contain;background:#000}.message{font-size:clamp(22px,4vw,34px);line-height:1.45;margin:25px auto 8px;max-width:760px}.sign{font-size:clamp(23px,4vw,32px);font-style:italic;color:#ff9cbe;margin:12px}.heart{display:inline-block;animation:pulse 1.15s infinite}@keyframes pulse{50%{transform:scale(1.25);filter:drop-shadow(0 0 12px #ff4b8b)}}button{border:1px solid #70ff9b;background:#082414;color:#baffce;border-radius:999px;padding:14px 24px;font: bold 14px ui-monospace,monospace;letter-spacing:.08em;cursor:pointer;box-shadow:0 0 25px #00ff6640}button:hover{background:#104326}.hint{color:#8ba394;font:12px ui-monospace,monospace;margin-top:12px}.hidden{display:none!important}
+</style>
+</head>
+<body><div class="scan"></div><main class="wrap">
+  <div class="terminal"><div>khomi@heart:~$ ./LOVE.exe</div><div>&gt; connection_established <span style="color:#fff">[OK]</span></div><div>&gt; recipient: TEHNIYAT <span style="color:#fff">[FOUND]</span></div><div>&gt; loading_something_from_the_heart... <span style="color:#fff">[DONE]</span></div></div>
+  <div class="tag">a little message from the heart</div>
+  <h1 class="heading">For you, <span>Tehniyat</span> <span class="heart">♥</span></h1>
+  <button id="start">▶ START YOUR SURPRISE</button>
+  <p class="hint" id="hint">Tap to play the video with sound.</p>
+  <section id="content" class="hidden">
+    <div class="video-frame"><video id="memory" playsinline controls preload="auto"><source src="assets/tehniyat_video.mp4" type="video/mp4">Your browser does not support this video.</video></div>
+    <p class="message">“My dear Tehniyat i love u so much and am sorry for all mistakes”</p>
+    <p class="sign">Always yours khomi <span class="heart">❤️</span></p>
+  </section>
+</main>
+<script>
+const start=document.getElementById('start'), content=document.getElementById('content'), video=document.getElementById('memory');
+start.addEventListener('click',async()=>{content.classList.remove('hidden');start.classList.add('hidden');document.getElementById('hint').classList.add('hidden');try{await video.play();}catch(e){video.controls=true;}try{await document.documentElement.requestFullscreen();}catch(e){} });
+</script></body></html>
